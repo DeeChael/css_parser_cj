@@ -1,0 +1,19 @@
+[package]
+  cjc-version = "1.1.0"
+  name = "css_parser"
+  organization = ""
+  description = "使用仓颉语言编写的 CSS 解析库"
+  version = "1.0.0"
+  target-dir = ""
+  script-dir = ""
+  output-type = "static"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = ""
+  package-configuration = {}
+  include = ["src"]
+  tag = ["css"]
+  repository = "https://www.github.com/DeeChael/css_parser_cj"
+  license = ["MIT"]
+
+[dependencies]
